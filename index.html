@@ -1,0 +1,597 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Patrick Sturião | Advogado Criminalista no Rio de Janeiro</title>
+<meta name="description" content="Patrick Sturião é advogado criminalista no Rio de Janeiro com atuação em flagrante, custódia, júri, prisões e penal econômico. OAB/RJ 228.765. Fale direto pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Patrick Sturião | Advogado Criminalista no Rio de Janeiro">
+<meta property="og:description" content="Flagrante, custódia, júri, prisões e penal econômico. Atendimento direto pelo WhatsApp.">
+<meta property="og:image" content="https://otaviorezende-site.github.io/Patrick-Sturiao-Advogado/assets/og-patrick.jpg">
+<meta property="og:url" content="https://otaviorezende-site.github.io/Patrick-Sturiao-Advogado/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Patrick Sturião | Advogado Criminalista no Rio de Janeiro">
+<meta name="twitter:description" content="Flagrante, custódia, júri, prisões e penal econômico. Atendimento direto pelo WhatsApp.">
+<meta name="twitter:image" content="https://otaviorezende-site.github.io/Patrick-Sturiao-Advogado/assets/og-patrick.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c0e12; --bg2:#12151d; --paper:#f4efe6; --paper2:#e9e1d2;
+  --ink:#171a21; --gold:#c9a45c; --gold2:#e6c987; --muted:#a8adba; --line:rgba(201,164,92,.28);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{font-family:'Inter',system-ui,sans-serif;background:var(--bg);color:var(--paper);overflow-x:hidden;line-height:1.65}
+::selection{background:var(--gold);color:#141414}
+h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;line-height:1.08;font-weight:600}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.eyebrow{letter-spacing:.32em;text-transform:uppercase;font-size:.72rem;font-weight:700;color:var(--gold)}
+/* progresso */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:200}
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:100;transform:translateY(-110%);transition:transform .7s cubic-bezier(.22,1,.36,1),background .4s,border-color .4s;border-bottom:1px solid transparent}
+nav.show{transform:none}
+nav.scrolled{background:rgba(12,14,18,.88);backdrop-filter:blur(14px);border-color:rgba(255,255,255,.07)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;padding:1rem 0;gap:1rem}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo-mark{width:42px;height:42px;border:1px solid var(--gold);display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;color:var(--gold);font-size:1.05rem}
+.logo b{font-family:'Fraunces',serif;font-size:1.12rem;letter-spacing:.04em;display:block;line-height:1.1}
+.logo small{letter-spacing:.26em;text-transform:uppercase;font-size:.58rem;color:var(--muted)}
+.nav-links{display:flex;gap:2rem;font-size:.88rem;font-weight:500}
+.nav-links a{opacity:.85;position:relative;padding:.3rem 0}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:0;background:var(--gold);transition:width .35s}
+.nav-links a:hover::after{width:100%}
+.btn{display:inline-flex;align-items:center;gap:.65rem;background:var(--gold);color:#171307;font-weight:700;padding:1rem 1.7rem;border-radius:999px;font-size:.95rem;transition:transform .3s,background .3s,box-shadow .3s;box-shadow:0 12px 34px rgba(201,164,92,.25);border:1px solid var(--gold);cursor:pointer}
+.btn:hover{background:var(--gold2);transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;fill:currentColor;flex:none}
+.btn-ghost{background:transparent;color:var(--paper);border-color:rgba(244,239,230,.35);box-shadow:none}
+.btn-ghost:hover{background:rgba(244,239,230,.08);border-color:var(--gold)}
+.btn-small{padding:.7rem 1.3rem;font-size:.86rem}
+@media(max-width:820px){.nav-links{display:none}.nav-in .btn{padding:.65rem .9rem;font-size:.8rem}.logo small{letter-spacing:.18em}.hero{padding-top:7rem}.hero h1{font-size:2.35rem;overflow-wrap:break-word}.hero p.lead{max-width:100%}.eyebrow{letter-spacing:.2em}}
+/* hero */
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;padding:8.5rem 0 5rem;overflow:hidden;background:radial-gradient(900px 600px at 85% 15%,rgba(201,164,92,.16),transparent 60%),radial-gradient(700px 500px at 0% 90%,rgba(38,52,92,.35),transparent 60%),var(--bg)}
+.hero::before{content:"JUSTIÇA";position:absolute;right:-2%;bottom:2%;font-family:'Fraunces',serif;font-weight:700;font-size:clamp(6rem,17vw,15rem);letter-spacing:.05em;color:transparent;-webkit-text-stroke:1px rgba(201,164,92,.13);pointer-events:none;line-height:1}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:4rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(2.9rem,7vw,5.4rem);margin:1.2rem 0 1.4rem}
+.hero h1 em{font-style:italic;color:var(--gold2)}
+.hero p.lead{font-size:clamp(1.05rem,2vw,1.25rem);color:#cfd3dd;max-width:34rem}
+.hero-ctas{display:flex;gap:1rem;flex-wrap:wrap;margin-top:2.4rem}
+.hero-areas{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:2.6rem}
+.chip{border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.82rem;color:#e8e2d4;background:rgba(255,255,255,.03)}
+.photo-frame{position:relative;justify-self:end;width:min(390px,100%)}
+.photo-frame::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:0}
+.photo-box{position:relative;z-index:1;aspect-ratio:4/5;background:linear-gradient(160deg,#232936,#141821 60%,#0e1016);overflow:hidden;display:grid;place-items:center}
+.photo-box img{width:100%;height:100%;object-fit:cover;object-position:center top}
+.photo-fallback{text-align:center;padding:2rem}
+.photo-fallback .mono{font-family:'Fraunces',serif;font-size:6rem;color:var(--gold);line-height:1}
+.photo-fallback p{letter-spacing:.3em;text-transform:uppercase;font-size:.68rem;color:var(--muted);margin-top:1rem}
+.photo-tag{position:absolute;z-index:2;left:-14px;bottom:26px;background:var(--paper);color:var(--ink);padding:.85rem 1.2rem;box-shadow:0 18px 40px rgba(0,0,0,.4)}
+.photo-tag b{font-family:'Fraunces',serif;display:block;font-size:1.02rem;line-height:1.15}
+.photo-tag span{font-size:.78rem;color:#5b5f6a}
+@media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr);gap:3rem}.photo-frame{justify-self:start;width:min(380px,88vw)}}
+/* marquee */
+.marquee{border-block:1px solid rgba(255,255,255,.08);padding:1.1rem 0;overflow:hidden;background:var(--bg2)}
+.marquee-track{display:flex;gap:3.5rem;width:max-content;animation:slide 30s linear infinite;font-family:'Fraunces',serif;font-size:1.15rem;letter-spacing:.14em;text-transform:uppercase;color:#d9d2c0;white-space:nowrap}
+.marquee-track i{color:var(--gold);font-style:normal}
+@keyframes slide{to{transform:translateX(-50%)}}
+/* seções */
+section{padding:7rem 0;position:relative}
+.fade-to-paper{height:180px;background:linear-gradient(180deg,var(--bg),var(--paper));margin-bottom:-1px}
+.fade-to-dark{height:180px;background:linear-gradient(180deg,var(--paper),var(--bg));margin-bottom:-1px}
+.paper{background:var(--paper);color:var(--ink)}
+.paper .eyebrow{color:#9a7a35}
+h2.title{font-size:clamp(2.1rem,5vw,3.6rem);margin:1rem 0 1.2rem;max-width:16ch}
+.sub{max-width:38rem;color:#4c505c;font-size:1.06rem}
+.dark .sub{color:#b9becb}
+.reveal{opacity:0;transform:translateY(44px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal.in{opacity:1;transform:none}
+.reveal-l{opacity:0;transform:translateX(-54px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal-r{opacity:0;transform:translateX(54px);transition:opacity .9s ease,transform .9s cubic-bezier(.22,1,.36,1)}
+.reveal-l.in,.reveal-r.in{opacity:1;transform:none}
+/* manifesto */
+.manifesto{font-family:'Fraunces',serif;font-size:clamp(1.7rem,4vw,3rem);line-height:1.3;max-width:22ch}
+.manifesto em{color:#9a7a35;font-style:italic}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:4.5rem;border-top:1px solid #d8cfba;padding-top:2.6rem}
+.stat b{font-family:'Fraunces',serif;font-size:clamp(2.2rem,5vw,3.4rem);color:#171a21;display:block;line-height:1}
+.stat span{font-size:.9rem;color:#5b5f6a}
+@media(max-width:700px){.stats{grid-template-columns:1fr;gap:1.6rem}}
+/* áreas */
+.area{border-top:1px solid var(--line);padding:2.6rem 0;display:grid;grid-template-columns:90px 1fr auto;gap:2rem;align-items:start;cursor:pointer;transition:background .35s}
+.area:last-of-type{border-bottom:1px solid var(--line)}
+.area:hover{background:rgba(201,164,92,.045)}
+.area-num{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--gold)}
+.area h3{font-size:clamp(1.7rem,4vw,2.6rem);margin-bottom:.7rem}
+.area p{color:#b9becb;max-width:40rem}
+.area-more{max-height:0;overflow:hidden;transition:max-height .6s cubic-bezier(.22,1,.36,1)}
+.area.open .area-more{max-height:340px}
+.area-more-in{padding-top:1.4rem;display:grid;gap:.55rem;color:#d7dae2;font-size:.98rem}
+.area-more-in li{list-style:none;padding-left:1.6rem;position:relative}
+.area-more-in li::before{content:"";position:absolute;left:0;top:.62em;width:9px;height:9px;border:1px solid var(--gold);transform:rotate(45deg)}
+.area .plus{width:46px;height:46px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:1.4rem;color:var(--gold);transition:transform .45s,background .45s;flex:none}
+.area.open .plus{transform:rotate(45deg);background:rgba(201,164,92,.14)}
+.area-cta{margin-top:1.5rem}
+@media(max-width:700px){.area{grid-template-columns:1fr auto}.area-num{display:none}}
+/* como funciona */
+.steps{margin-top:4rem;display:grid;gap:0}
+.step{display:grid;grid-template-columns:120px 1fr;gap:2.5rem;padding:2.4rem 0;border-top:1px solid #d8cfba;align-items:start}
+.step:last-child{border-bottom:1px solid #d8cfba}
+.step-n{font-family:'Fraunces',serif;font-size:3.4rem;line-height:1;color:transparent;-webkit-text-stroke:1.5px #9a7a35}
+.step h3{font-size:1.55rem;margin-bottom:.5rem}
+.step p{color:#4c505c;max-width:42rem}
+@media(max-width:700px){.step{grid-template-columns:64px 1fr;gap:1.2rem}.step-n{font-size:2.2rem}}
+/* sobre */
+.sobre-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:4.5rem;align-items:center}
+.sobre-photo{position:relative;width:min(340px,100%);justify-self:center}
+.sobre-photo .photo-box{aspect-ratio:4/5}
+.sobre-photo::after{content:"";position:absolute;inset:-18px 18px 18px -18px;border:1px solid var(--line);z-index:-1}
+.sobre p{color:#c6cad4;margin-bottom:1.2rem;max-width:36rem}
+.sobre .assinatura{font-family:'Fraunces',serif;font-style:italic;font-size:1.7rem;color:var(--gold2);margin-top:2rem}
+@media(max-width:900px){.sobre-grid{grid-template-columns:1fr;gap:3rem}}
+/* urgente */
+.urgente{background:linear-gradient(140deg,#1a1410,#12151d 55%);border-block:1px solid var(--line)}
+.urgente-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:3.5rem;align-items:center}
+.urgente h2{font-size:clamp(2rem,5vw,3.4rem);margin:1rem 0}
+.urgente p{color:#c6cad4;max-width:34rem}
+.check-list{display:grid;gap:1rem}
+.check-list li{list-style:none;display:flex;gap:1rem;align-items:flex-start;background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);padding:1.1rem 1.3rem}
+.check-list b{color:var(--gold);font-family:'Fraunces',serif}
+@media(max-width:900px){.urgente-grid{grid-template-columns:1fr}}
+/* faq */
+.faq-item{border-top:1px solid #d8cfba}
+.faq-item:last-child{border-bottom:1px solid #d8cfba}
+.faq-q{width:100%;background:none;border:0;text-align:left;font-family:'Fraunces',serif;font-size:clamp(1.15rem,2.6vw,1.5rem);color:var(--ink);padding:1.7rem 3rem 1.7rem 0;cursor:pointer;position:relative}
+.faq-q::after{content:"+";position:absolute;right:.4rem;top:50%;transform:translateY(-50%);color:#9a7a35;font-size:1.7rem;transition:transform .4s}
+.faq-item.open .faq-q::after{transform:translateY(-50%) rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .55s cubic-bezier(.22,1,.36,1)}
+.faq-item.open .faq-a{max-height:300px}
+.faq-a p{padding:0 0 1.8rem;color:#4c505c;max-width:44rem}
+/* contato */
+.contato{text-align:center;padding:8rem 0}
+.contato h2{font-size:clamp(2.4rem,6.5vw,4.6rem);max-width:18ch;margin:1rem auto 1.4rem}
+.contato h2 em{color:var(--gold2);font-style:italic}
+.contato p{color:#b9becb;max-width:36rem;margin:0 auto 2.6rem}
+.contato-areas{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.6rem}
+/* rodapé */
+footer{border-top:1px solid rgba(255,255,255,.08);padding:4rem 0 7.5rem;background:#090b0f}
+.foot-grid{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:3rem}
+footer h4{font-family:'Fraunces',serif;font-size:1.05rem;margin-bottom:1rem;color:var(--gold2)}
+footer p,footer a{color:#9aa0ae;font-size:.93rem}
+footer ul{list-style:none;display:grid;gap:.55rem}
+.foot-bottom{margin-top:3.5rem;padding-top:1.8rem;border-top:1px solid rgba(255,255,255,.07);display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#6f7584}
+.foot-bottom button{background:none;border:0;color:#9aa0ae;cursor:pointer;font-size:.82rem;text-decoration:underline}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr}}
+/* flutuante único */
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:150;width:62px;height:62px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 14px 36px rgba(0,0,0,.45);transition:transform .3s}
+.wa-float:hover{transform:scale(1.08)}
+.wa-float svg{width:32px;height:32px;fill:#fff}
+.wa-float::before{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid rgba(37,211,102,.55);animation:pulse 2.2s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:1}100%{transform:scale(1.55);opacity:0}}
+/* LGPD */
+#lgpd{position:fixed;left:16px;right:16px;bottom:16px;z-index:180;background:#171b24;border:1px solid var(--line);padding:1.3rem 1.5rem;display:none;gap:1.2rem;align-items:center;justify-content:space-between;box-shadow:0 24px 60px rgba(0,0,0,.55);max-width:860px;margin:0 auto}
+#lgpd.show{display:flex}
+#lgpd p{font-size:.9rem;color:#cfd3dd}
+#lgpd a{text-decoration:underline;color:var(--gold2)}
+.lgpd-btns{display:flex;gap:.7rem;flex:none}
+.lgpd-btns button{padding:.75rem 1.4rem;border-radius:999px;font-weight:700;cursor:pointer;font-size:.88rem}
+#lgpd-aceitar{background:var(--gold);border:1px solid var(--gold);color:#171307}
+#lgpd-recusar{background:transparent;border:1px solid rgba(244,239,230,.4);color:var(--paper)}
+@media(max-width:640px){#lgpd{flex-direction:column;align-items:stretch}.lgpd-btns button{flex:1}}
+/* modal privacidade */
+#privacidade{position:fixed;inset:0;z-index:190;background:rgba(6,7,10,.82);backdrop-filter:blur(6px);display:none;place-items:center;padding:1.2rem}
+#privacidade.show{display:grid}
+.priv-box{background:var(--paper);color:var(--ink);max-width:680px;max-height:84svh;overflow:auto;padding:2.6rem}
+.priv-box h3{font-size:1.9rem;margin-bottom:1.2rem}
+.priv-box h4{margin:1.6rem 0 .5rem;font-size:1rem}
+.priv-box p{color:#4c505c;font-size:.95rem;margin-bottom:.8rem}
+.priv-close{margin-top:1.8rem}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.reveal-l,.reveal-r{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav id="nav">
+  <div class="wrap nav-in">
+    <a class="logo" href="#inicio" aria-label="Patrick Sturião advocacia criminal">
+      <span class="logo-mark">PS</span>
+      <span><b>Patrick Sturião</b><small>Advocacia Criminal</small></span>
+    </a>
+    <div class="nav-links">
+      <a href="#areas">Áreas de atuação</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#perguntas">Perguntas frequentes</a>
+    </div>
+    <a class="btn btn-small wa-link" data-msg="Olá Patrick, vim pelo seu site e quero falar sobre um caso criminal." href="#contato">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Falar agora
+    </a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="eyebrow reveal">Advogado criminalista no Rio de Janeiro</p>
+      <h1 class="reveal">Defesa criminal com <em>estratégia</em> desde o primeiro momento</h1>
+      <p class="lead reveal">Flagrante, custódia, júri, prisões e penal econômico tratados com leitura técnica do caso, comunicação direta e os próximos passos explicados sem juridiquês. Famílias orientadas desde as primeiras horas.</p>
+      <div class="hero-ctas reveal">
+        <a class="btn wa-link" data-msg="Olá Patrick, vim pelo seu site e quero falar sobre um caso criminal." href="#contato">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Falar pelo WhatsApp
+        </a>
+        <a class="btn btn-ghost" href="#areas">Conhecer as áreas</a>
+      </div>
+      <div class="hero-areas reveal">
+        <span class="chip">Flagrante e custódia</span>
+        <span class="chip">Tribunal do júri</span>
+        <span class="chip">Prisões</span>
+        <span class="chip">Penal econômico</span>
+      </div>
+    </div>
+    <div class="photo-frame reveal-r">
+      <div class="photo-box">
+        <img src="assets/patrick-retrato.jpg" alt="Patrick Sturião, advogado criminalista no Rio de Janeiro" onerror="this.remove()">
+        <div class="photo-fallback" aria-hidden="true">
+          <div class="mono">PS</div>
+          <p>Patrick Sturião</p>
+        </div>
+      </div>
+      <div class="photo-tag">
+        <b>Patrick Sturião</b>
+        <span>Advocacia criminal no RJ · OAB/RJ 228.765</span>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track" id="marquee-track">
+    <span>Flagrante e custódia</span><i>◆</i><span>Tribunal do júri</span><i>◆</i><span>Prisões</span><i>◆</i><span>Penal econômico</span><i>◆</i><span>Rio de Janeiro</span><i>◆</i>
+  </div>
+</div>
+
+<div class="fade-to-paper"></div>
+<section class="paper" style="padding-top:2rem">
+  <div class="wrap">
+    <p class="eyebrow reveal">O momento importa</p>
+    <p class="manifesto reveal" style="margin-top:1.4rem">Em matéria criminal, a primeira decisão costuma pesar em <em>todo o resto</em> do caso.</p>
+    <p class="sub reveal" style="margin-top:1.8rem">Depoimento, audiência, prazo e cumprimento de pena pedem orientação antes do passo seguinte. Aqui o contato é direto, a conversa é objetiva e você entende onde o caso está e o que pode ser feito a partir daí.</p>
+    <div class="stats">
+      <div class="stat reveal"><b><span class="count" data-to="992">0</span></b><span>publicações sobre advocacia criminal no perfil público</span></div>
+      <div class="stat reveal"><b><span class="count" data-to="28.8" data-dec="1">0</span> mil</b><span>seguidores acompanhando o conteúdo jurídico</span></div>
+      <div class="stat reveal"><b><span class="count" data-to="3">0</span></b><span>frentes de atuação do flagrante à execução da pena</span></div>
+    </div>
+  </div>
+</section>
+<div class="fade-to-dark"></div>
+
+<section class="dark" id="areas" style="padding-top:2rem">
+  <div class="wrap">
+    <p class="eyebrow reveal">Áreas de atuação</p>
+    <h2 class="title reveal">Três frentes. Um só compromisso com a defesa.</h2>
+    <p class="sub reveal">Toque em cada área para ver como o atendimento acontece e já chamar no WhatsApp com a mensagem pronta para o seu caso.</p>
+
+    <div style="margin-top:3.5rem">
+      <article class="area reveal" tabindex="0">
+        <div class="area-num">01</div>
+        <div>
+          <h3>Flagrante, custódia e inquérito</h3>
+          <p>As primeiras horas definem muito do que vem depois. Orientação à família desde a prisão, audiência de custódia, depoimento acompanhado e leitura do que já foi produzido contra ou a favor.</p>
+          <div class="area-more"><div class="area-more-in">
+            <li>Orientação imediata à família após a prisão em flagrante</li>
+            <li>Atuação na audiência de custódia e pedidos de liberdade</li>
+            <li>Preparação para depoimento e oitivas</li>
+            <li>Acompanhamento em delegacia quando o caso pede presença</li>
+            <li>Análise de provas e dos próximos movimentos da investigação</li>
+            <li>Pedidos e medidas cabíveis ainda na fase policial</li>
+          </div>
+          <a class="btn btn-small area-cta wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre flagrante, custódia ou inquérito." href="#contato">Falar sobre flagrante</a>
+          </div>
+        </div>
+        <div class="plus" aria-hidden="true">+</div>
+      </article>
+
+      <article class="area reveal" tabindex="0">
+        <div class="area-num">02</div>
+        <div>
+          <h3>Processo penal, júri e penal econômico</h3>
+          <p>Defesa técnica ao longo da ação penal, no Tribunal do Júri e em casos de penal econômico, com estratégia construída a partir dos autos e comunicação clara sobre cada etapa, audiência e prazo.</p>
+          <div class="area-more"><div class="area-more-in">
+            <li>Leitura completa dos autos e definição de estratégia</li>
+            <li>Resposta à acusação e demais peças da defesa</li>
+            <li>Preparação para audiências, interrogatório e sessões do júri</li>
+            <li>Defesa em investigações e processos de penal econômico</li>
+            <li>Acompanhamento de prazos, decisões e recursos cabíveis</li>
+          </div>
+          <a class="btn btn-small area-cta wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre processo penal, júri ou penal econômico." href="#contato">Falar sobre processo</a>
+          </div>
+        </div>
+        <div class="plus" aria-hidden="true">+</div>
+      </article>
+
+      <article class="area reveal" tabindex="0">
+        <div class="area-num">03</div>
+        <div>
+          <h3>Prisões e execução penal</h3>
+          <p>Depois da condenação, direitos continuam existindo. Acompanhamento de quem está preso, do cumprimento da pena e dos pedidos que a lei permite em cada etapa, com a família informada.</p>
+          <div class="area-more"><div class="area-more-in">
+            <li>Conferência do cálculo e do andamento da execução</li>
+            <li>Progressão de regime e demais benefícios previstos em lei</li>
+            <li>Pedidos de saída, remição e outros direitos do apenado</li>
+            <li>Orientação para a família sobre o que esperar de cada etapa</li>
+          </div>
+          <a class="btn btn-small area-cta wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre prisão ou execução penal." href="#contato">Falar sobre execução</a>
+          </div>
+        </div>
+        <div class="plus" aria-hidden="true">+</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="fade-to-paper"></div>
+<section class="paper" id="como-funciona" style="padding-top:2rem">
+  <div class="wrap">
+    <p class="eyebrow reveal">Como funciona o atendimento</p>
+    <h2 class="title reveal">Do primeiro contato ao próximo passo</h2>
+    <div class="steps">
+      <div class="step reveal-l"><div class="step-n">1</div><div>
+        <h3>Você chama no WhatsApp</h3>
+        <p>A mensagem já chega identificando a área do caso. Conte o essencial e, se tiver, envie os documentos que já estão com você.</p>
+      </div></div>
+      <div class="step reveal-l"><div class="step-n">2</div><div>
+        <h3>Leitura do caso</h3>
+        <p>O material é analisado com calma para entender em que fase o caso está, quais prazos correm e o que precisa de decisão imediata.</p>
+      </div></div>
+      <div class="step reveal-l"><div class="step-n">3</div><div>
+        <h3>Conversa objetiva</h3>
+        <p>Você recebe o cenário explicado em linguagem simples, os caminhos possíveis e os riscos de cada um, sem promessa de resultado.</p>
+      </div></div>
+      <div class="step reveal-l"><div class="step-n">4</div><div>
+        <h3>Estratégia em andamento</h3>
+        <p>Definido o caminho, a defesa segue com acompanhamento dos atos e comunicação direta sempre que algo relevante acontecer no caso.</p>
+      </div></div>
+    </div>
+  </div>
+</section>
+<div class="fade-to-dark"></div>
+
+<section class="dark sobre" id="sobre" style="padding-top:2rem">
+  <div class="wrap sobre-grid">
+    <div class="sobre-photo reveal-l">
+      <div class="photo-box">
+        <img src="assets/patrick-sobre.jpg" alt="Retrato de Patrick Sturião" loading="lazy" onerror="this.remove()">
+        <div class="photo-fallback" aria-hidden="true">
+          <div class="mono">PS</div>
+          <p>Advocacia criminal</p>
+        </div>
+      </div>
+    </div>
+    <div class="reveal-r">
+      <p class="eyebrow">Sobre</p>
+      <h2 class="title">Patrick Sturião</h2>
+      <p>Advogado criminalista no Rio de Janeiro, OAB/RJ 228.765, com atuação em flagrante, custódia, Tribunal do Júri, prisões e penal econômico.</p>
+      <p>Parte do trabalho é orientar famílias nas horas mais difíceis, quando um familiar é preso e ninguém sabe qual é o próximo passo.</p>
+      <p>No perfil público, compartilha conteúdo constante sobre a realidade da advocacia criminal, explicando o processo penal de forma direta para quem precisa entender os próprios direitos.</p>
+      <p>O atendimento segue o mesmo princípio. Informação clara, leitura técnica do caso e defesa conduzida com responsabilidade em cada fase.</p>
+      <p class="assinatura">Patrick Sturião</p>
+    </div>
+  </div>
+</section>
+
+<section class="urgente">
+  <div class="wrap urgente-grid">
+    <div class="reveal-l">
+      <p class="eyebrow">Situação urgente</p>
+      <h2>Alguém próximo foi preso ou chamado para depor?</h2>
+      <p>As primeiras horas pedem orientação antes de qualquer declaração. Chame no WhatsApp contando o que aconteceu e onde a pessoa está.</p>
+      <div style="margin-top:2.2rem">
+        <a class="btn wa-link" data-msg="Olá Patrick, vim pelo seu site e é uma situação urgente. Preciso de orientação agora." href="#contato">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          Pedir orientação agora
+        </a>
+      </div>
+    </div>
+    <ul class="check-list reveal-r">
+      <li><b>1</b><span>Anote delegacia, horário e o que foi dito até aqui</span></li>
+      <li><b>2</b><span>Guarde intimações, autos e qualquer documento entregue</span></li>
+      <li><b>3</b><span>Evite depoimento sem orientação prévia da defesa</span></li>
+      <li><b>4</b><span>Avise a família e centralize as informações em uma pessoa</span></li>
+    </ul>
+  </div>
+</section>
+
+<div class="fade-to-paper"></div>
+<section class="paper" id="perguntas" style="padding-top:2rem">
+  <div class="wrap">
+    <p class="eyebrow reveal">Perguntas frequentes</p>
+    <h2 class="title reveal">Antes de chamar, vale saber</h2>
+    <div style="margin-top:3rem">
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">Fui intimado para depor. Preciso de advogado?</button>
+        <div class="faq-a"><p>Você tem o direito de ser acompanhado e orientado antes do depoimento. Entender o motivo da intimação e o que pode ser perguntado muda a forma de se apresentar e evita declarações precipitadas.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">A conversa pelo WhatsApp é sigilosa?</button>
+        <div class="faq-a"><p>O sigilo profissional protege as informações compartilhadas com a defesa. Conte apenas o necessário no primeiro contato e envie documentos sensíveis somente quando solicitado.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">Vocês atendem familiares de quem está preso?</button>
+        <div class="faq-a"><p>Sim. Na execução penal a família costuma ser quem acompanha prazos e benefícios. A orientação explica em que ponto o cumprimento está e quais pedidos podem ser avaliados.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">Dá para garantir o resultado do caso?</button>
+        <div class="faq-a"><p>Nenhum profissional sério garante resultado em processo criminal. O compromisso é com análise técnica, estratégia adequada ao caso e comunicação honesta sobre possibilidades e riscos.</p></div>
+      </div>
+      <div class="faq-item reveal">
+        <button class="faq-q" type="button">O que devo enviar no primeiro contato?</button>
+        <div class="faq-a"><p>Um resumo do que aconteceu, a cidade, a fase atual do caso e os documentos que já tiver em mãos, como intimação ou decisão. A partir disso a conversa avança com direção.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="fade-to-dark"></div>
+
+<section class="contato" id="contato" style="padding-top:2rem">
+  <div class="wrap">
+    <p class="eyebrow reveal">Contato direto</p>
+    <h2 class="reveal">Seu caso merece ser lido com <em>atenção</em></h2>
+    <p class="reveal">Chame no WhatsApp e conte o que está acontecendo. A mensagem já chega organizada pela área do caso para agilizar o atendimento.</p>
+    <a class="btn wa-link reveal" data-msg="Olá Patrick, vim pelo seu site e quero falar sobre um caso criminal." href="#contato">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+      Começar a conversa
+    </a>
+    <div class="contato-areas reveal">
+      <a class="chip wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre flagrante ou custódia." href="#contato">Flagrante e custódia</a>
+      <a class="chip wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre júri ou processo penal." href="#contato">Júri e processo</a>
+      <a class="chip wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre prisão ou execução penal." href="#contato">Prisões e execução</a>
+      <a class="chip wa-link" data-msg="Olá Patrick, vim pelo seu site e preciso de orientação sobre penal econômico." href="#contato">Penal econômico</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#inicio" style="margin-bottom:1.2rem">
+          <span class="logo-mark">PS</span>
+          <span><b>Patrick Sturião</b><small>Advocacia Criminal</small></span>
+        </a>
+        <p style="margin-top:1.2rem;max-width:22rem">Advocacia criminal no Rio de Janeiro com atuação em flagrante, custódia, júri, prisões e penal econômico. OAB/RJ 228.765.</p>
+      </div>
+      <div>
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#areas">Áreas de atuação</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#perguntas">Perguntas frequentes</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Atendimento</h4>
+        <ul>
+          <li><a class="wa-link" data-msg="Olá Patrick, vim pelo seu site e quero falar sobre um caso criminal." href="#contato">WhatsApp direto</a></li>
+          <li><a href="https://www.instagram.com/sturiaoadv/" target="_blank" rel="noopener">Instagram @sturiaoadv</a></li>
+          <li><span style="color:#9aa0ae;font-size:.93rem">Rio de Janeiro e região</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="ano"></span> Patrick Sturião. Conteúdo informativo, sem promessa de resultado.</span>
+      <button type="button" id="abrir-privacidade">Política de privacidade</button>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float wa-link" data-msg="Olá Patrick, vim pelo seu site e quero falar sobre um caso criminal." href="#contato" aria-label="Falar com Patrick Sturião pelo WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<div id="lgpd" role="dialog" aria-label="Aviso de cookies">
+  <p>Este site usa cookies para melhorar a navegação e entender como as páginas são acessadas. Você pode aceitar ou recusar. Saiba mais na <a href="#" id="lgpd-privacidade">política de privacidade</a>.</p>
+  <div class="lgpd-btns">
+    <button type="button" id="lgpd-recusar">Recusar</button>
+    <button type="button" id="lgpd-aceitar">Aceitar</button>
+  </div>
+</div>
+
+<div id="privacidade" role="dialog" aria-modal="true" aria-label="Política de privacidade">
+  <div class="priv-box">
+    <h3>Política de privacidade</h3>
+    <p>Esta página apresenta a atuação profissional de Patrick Sturião e direciona o contato para o WhatsApp e para o Instagram. Nenhum formulário coleta dados neste site.</p>
+    <h4>Dados compartilhados por você</h4>
+    <p>Ao chamar no WhatsApp, as informações enviadas são usadas apenas para o atendimento e protegidas pelo sigilo profissional da advocacia.</p>
+    <h4>Cookies</h4>
+    <p>Cookies podem ser usados para funcionamento básico e medição de acesso. A sua escolha no aviso de cookies fica salva neste navegador e pode ser alterada limpando os dados do site.</p>
+    <h4>Seus direitos</h4>
+    <p>Você pode pedir acesso, correção ou exclusão de dados pessoais compartilhados, conforme a Lei Geral de Proteção de Dados, pelo próprio canal de atendimento.</p>
+    <button type="button" class="btn btn-small priv-close" id="fechar-privacidade">Entendi</button>
+  </div>
+</div>
+
+<script>
+// Número público do WhatsApp do link da bio. Preencher somente com o número confirmado no perfil.
+const NUMERO_WHATSAPP = "5521982330467";
+document.querySelectorAll(".wa-link").forEach(function(el){
+  if(NUMERO_WHATSAPP){
+    el.href = "https://wa.me/" + NUMERO_WHATSAPP + "?text=" + encodeURIComponent(el.dataset.msg || "");
+    el.target = "_blank";
+    el.rel = "noopener";
+  }
+});
+document.getElementById("ano").textContent = new Date().getFullYear();
+// nav
+const nav = document.getElementById("nav");
+requestAnimationFrame(function(){ setTimeout(function(){ nav.classList.add("show"); }, 250); });
+addEventListener("scroll", function(){
+  nav.classList.toggle("scrolled", scrollY > 40);
+  const h = document.documentElement;
+  document.getElementById("progress").style.width = (scrollY / (h.scrollHeight - innerHeight) * 100) + "%";
+}, {passive:true});
+// marquee duplicado para loop contínuo
+const track = document.getElementById("marquee-track");
+track.innerHTML += track.innerHTML;
+// reveals repetindo na ida e na volta
+const io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ e.target.classList.toggle("in", e.isIntersecting); });
+}, {threshold:.18});
+document.querySelectorAll(".reveal,.reveal-l,.reveal-r").forEach(function(el){ io.observe(el); });
+// contadores
+const ioCount = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(!e.isIntersecting) return;
+    const el = e.target, to = parseFloat(el.dataset.to), dec = parseInt(el.dataset.dec || "0");
+    const start = performance.now(), dur = 1600;
+    (function tick(now){
+      const p = Math.min((now - start) / dur, 1);
+      const v = to * (1 - Math.pow(1 - p, 3));
+      el.textContent = v.toFixed(dec).replace(".", ",");
+      if(p < 1) requestAnimationFrame(tick);
+    })(start);
+  });
+}, {threshold:.5});
+document.querySelectorAll(".count").forEach(function(el){ ioCount.observe(el); });
+// áreas expansíveis
+document.querySelectorAll(".area").forEach(function(area){
+  function toggle(ev){
+    if(ev.target.closest("a")) return;
+    const was = area.classList.contains("open");
+    document.querySelectorAll(".area.open").forEach(function(a){ a.classList.remove("open"); });
+    if(!was) area.classList.add("open");
+  }
+  area.addEventListener("click", toggle);
+  area.addEventListener("keydown", function(ev){ if(ev.key === "Enter" || ev.key === " "){ ev.preventDefault(); toggle(ev); } });
+});
+// faq
+document.querySelectorAll(".faq-item").forEach(function(item){
+  item.querySelector(".faq-q").addEventListener("click", function(){
+    const was = item.classList.contains("open");
+    document.querySelectorAll(".faq-item.open").forEach(function(i){ i.classList.remove("open"); });
+    if(!was) item.classList.add("open");
+  });
+});
+// LGPD
+const lgpd = document.getElementById("lgpd");
+if(!localStorage.getItem("lgpd-escolha")) setTimeout(function(){ lgpd.classList.add("show"); }, 900);
+function escolher(v){ localStorage.setItem("lgpd-escolha", v); lgpd.classList.remove("show"); }
+document.getElementById("lgpd-aceitar").addEventListener("click", function(){ escolher("aceito"); });
+document.getElementById("lgpd-recusar").addEventListener("click", function(){ escolher("recusado"); });
+// privacidade
+const priv = document.getElementById("privacidade");
+function abrirPriv(ev){ if(ev) ev.preventDefault(); priv.classList.add("show"); }
+document.getElementById("abrir-privacidade").addEventListener("click", abrirPriv);
+document.getElementById("lgpd-privacidade").addEventListener("click", abrirPriv);
+document.getElementById("fechar-privacidade").addEventListener("click", function(){ priv.classList.remove("show"); });
+priv.addEventListener("click", function(ev){ if(ev.target === priv) priv.classList.remove("show"); });
+</script>
+</body>
+</html>
