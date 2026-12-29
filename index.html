@@ -259,6 +259,21 @@ a.chip:hover{border-color:var(--gold);color:var(--gold2)}
  .hero-video{height:62svh;object-position:50% 8%}
  .hero-veil{height:62svh;background:linear-gradient(180deg,rgba(10,12,16,.58) 0%,transparent 30%,transparent 52%,var(--bg) 100%)}
 }
+
+/* v3 vídeo do nicho em fundo inteiro + retrato emoldurado */
+.hero{padding:9.5rem 0 6.5rem;align-items:center}
+.hero-video{inset:0;width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-veil{inset:0;height:auto;background:linear-gradient(90deg,rgba(10,12,16,.93) 0%,rgba(10,12,16,.8) 42%,rgba(10,12,16,.52) 72%,rgba(10,12,16,.42) 100%),linear-gradient(180deg,rgba(10,12,16,.62) 0%,transparent 30%,transparent 58%,rgba(10,12,16,.94) 100%)}
+.hero-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,.72fr);gap:4.5rem;max-width:none;align-items:center}
+.hero .photo-frame{justify-self:end;width:min(370px,100%);margin:0}
+.hero .photo-box{box-shadow:0 34px 80px rgba(0,0,0,.55)}
+.hero .chip{background:rgba(12,14,18,.5);backdrop-filter:blur(8px)}
+@media(max-width:900px){
+ .hero{padding:8rem 0 5.5rem;min-height:auto}
+ .hero-grid{grid-template-columns:minmax(0,1fr);gap:3.2rem}
+ .hero .photo-frame{justify-self:start;width:min(340px,86vw)}
+ .hero-veil{background:linear-gradient(180deg,rgba(10,12,16,.78) 0%,rgba(10,12,16,.62) 40%,rgba(10,12,16,.8) 72%,rgba(10,12,16,.96) 100%)}
+}
 </style>
 </head>
 <body>
@@ -293,8 +308,8 @@ a.chip:hover{border-color:var(--gold);color:var(--gold2)}
 </div>
 
 <header class="hero" id="inicio">
-  <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/patrick-retrato.jpg" aria-hidden="true">
-    <source src="assets/hero-patrick.mp4" type="video/mp4">
+  <video class="hero-video" id="hero-video" autoplay muted loop playsinline preload="auto" poster="assets/hero-nicho-poster.jpg" aria-hidden="true">
+    <source src="assets/hero-nicho.mp4" type="video/mp4">
   </video>
   <div class="hero-veil" aria-hidden="true"></div>
   <div class="wrap hero-grid">
@@ -315,6 +330,10 @@ a.chip:hover{border-color:var(--gold);color:var(--gold2)}
         <span class="chip">Penal econômico</span>
       </div>
     </div>
+    <figure class="photo-frame reveal-r" style="--d:.3s">
+      <div class="photo-box"><img src="assets/patrick-retrato.jpg" alt="Patrick Sturião em retrato profissional" width="1024" height="1280"></div>
+      <figcaption class="photo-tag"><b>Patrick Sturião</b><span>OAB/RJ 228.765</span></figcaption>
+    </figure>
   </div>
   <a class="hero-scroll" href="#areas" aria-label="Ir para as áreas de atuação">Role<i></i></a>
 </header>
